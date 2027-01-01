@@ -36,7 +36,9 @@ Wartime Medical Education and Disruptions to Physician Labor Supply: Impacts on 
 
 ### Current Teaching
 
-International Economics (Undergraduate), University of Southern Denmark, Fall 2026
+International Economics 2 (Undergraduate), University of Southern Denmark, Spring 2027
+
+International Economics 1 (Undergraduate), University of Southern Denmark, Fall 2026
 
 Perspectives on Economic Behaviour (Undergraduate), University of Southern Denmark, Fall 2026
 
