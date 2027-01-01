@@ -28,7 +28,7 @@ The American Medical Directory Panel: Comparing AI-Assisted and LLM Transcriptio
 
 ### Work in Progress
 
-Women's Schooling, Work, and Marriage: Evidence from Twins and Sister
+Women's Schooling, Work, and Marriage: Evidence from Twins and Sisters
 
 Germ Theory at Home: Health Information and Child Mortality during the Epidemiological Transition (with <a href="https://jamesfeigenbaum.github.io/" target="_blank" rel="noopener noreferrer">James Feigenbaum</a> and <a href="https://www.laurenhoehnvelasco.com/" target="_blank" rel="noopener noreferrer">Lauren Hoehn-Velasco</a>) [<a href="pdfs/GermTheory_Abstract.pdf" target="_blank" rel="noopener noreferrer">Abstract</a>]
 
