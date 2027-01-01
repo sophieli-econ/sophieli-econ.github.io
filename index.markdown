@@ -20,7 +20,7 @@ The Effect of a Woman-Friendly Occupation on Employment: U.S. Postmasters Before
 
 ### Working Papers
 
-Compulsory Schooling, Educational Inequality, and the Returns to Education [<a href="pdfs/SophieLi_Returns_Education.pdf" target="_blank" rel="noopener noreferrer">Draft</a>]
+Compulsory Schooling, Educational Inequality, and the Returns to Education [<a href="pdfs/SophieLi_Returns_Education.pdf" target="_blank" rel="noopener noreferrer">Draft</a>] **- Updated**
 
 * Previously circulated as "Returns to Education for Women: Evidence from U.S. Compulsory Schooling Laws"
 
